@@ -14,9 +14,12 @@ For implementing the UDP flooding DoS attack we require attacker machine on whic
 
 Instruction:
 
-1.Open Linux terminal and write python try1.py.
+1.Open Linux terminal and write python DoS.py.
+
 2.Specify the packet size and victim IP address and port number.
+
 4.Specify the number of seconds to flood on a victim machine.
+
 5.Click on Enter
 
 ![](https://github.com/SidrahJunaid/Denial-of-Service-Attack/blob/master/screenshots/1.PNG)
@@ -28,7 +31,9 @@ For defending the machine, snort rules are implemented on victim machine which g
 Instruction:
 
 1.After installing snort setup application, we will need to change a couple of parameters in the c:\snort\etc\snort.conf file.
+
 2.  Open a command prompt as Administrator, switch to the "C:\Snort\Bin" directory and run "snort.exe -W" to see a list of interfaces available to Snort. 
+
 3.  To start snort in IDS mode, run the following command:
 
 snort -c c:\snort\etc\snort.conf -l c:\snort\log -i 3
@@ -36,13 +41,17 @@ snort -c c:\snort\etc\snort.conf -l c:\snort\log -i 3
 ![](https://github.com/SidrahJunaid/Denial-of-Service-Attack/blob/master/screenshots/2.PNG)
 
 ## 2.3 System Configuration:
+
 # Attacker Machine:
 
 Operating System: Ubuntu 14.04LTS
+
 Base Memory:1024 MB
 
 # Victim Machine:
+
 Operating System: Windows 10
+
 Memory:4GB
 
 ## 3.Flow Diagram
@@ -53,6 +62,7 @@ Memory:4GB
 
 
 ## 3.2Victim Side
+
 ![](https://github.com/SidrahJunaid/Denial-of-Service-Attack/blob/master/screenshots/8.PNG)
 
 ## 3.2Protocol used in Attack
@@ -65,6 +75,7 @@ User Datagram Protocol UDP is a transport layer protocol used with IP network la
 The attack is initiated by sending a great amount of UDP packets to a victim host. Thus, the large number of victim system’s resources will be consumed with dealing the attacking packets, which eventually causes the system to be unreachable by other clients. When you send a UDP packet to a random port such but there is nothing there, the destination computer would generate an ICMP based packet (Destination unreachable). 
 
 ## Output:
+
 ![](https://github.com/SidrahJunaid/Denial-of-Service-Attack/blob/master/screenshots/3.PNG)
 ![](https://github.com/SidrahJunaid/Denial-of-Service-Attack/blob/master/screenshots/4.PNG)
 
